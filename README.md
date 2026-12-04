@@ -9,48 +9,48 @@
   <a href="https://nyamnyam-canvas.vercel.app/demo"><img src="https://img.shields.io/badge/%EB%83%A0%EB%83%A0%EC%BA%94%EB%B2%84%EC%8A%A4-DEMO-f59e0b?style=for-the-badge&labelColor=3f3f46" alt="냠냠캔버스 체험"></a>
 </p>
 
-## 대표 프로젝트
+## 대⁠표 프⁠로⁠젝⁠트
 
 <table>
   <tr>
-    <td width="216"><a href="https://maple-dashboard-eta.vercel.app"><img src="./assets/maple.png" width="200" alt="메이플 대시보드 홈 화면"></a></td>
+    <td width="156"><a href="https://maple-dashboard-eta.vercel.app"><img src="./assets/maple.png" width="140" alt="메이플 대시보드 홈 화면"></a></td>
     <td>
-      <img src="./assets/icon-maple.png" width="20" height="20" alt=""> <b>메이플 대시보드</b> · 개인 · 운영 중<br>
-      계산기부터 썬데이 예측·숙제 현황까지, 매일 쓰며 키운 메이플 도구 사이트<br>
-      <sub>Next.js · Supabase · NEXON Open API · CLOVA OCR · GitHub Actions</sub><br>
-      <a href="https://maple-dashboard-eta.vercel.app">사이트</a> · <a href="https://github.com/JEONJOOHYUN/maple-dashboard">코드</a>
+      <img src="./assets/icon-maple.png" width="20" height="20" alt=""> <b>메⁠이⁠플 대⁠시⁠보⁠드</b> · 개⁠인 · 운⁠영 중<br>
+      계⁠산⁠기⁠부⁠터 썬⁠데⁠이 예⁠측 · 숙⁠제 현⁠황⁠까⁠지, 매⁠일 쓰⁠며 키⁠운 메⁠이⁠플 도⁠구 사⁠이⁠트<br>
+      <sub>Next.js · Supabase · NEXON Open API · CLOVA OCR · GitHub Actions</sub><br>
+      <a href="https://maple-dashboard-eta.vercel.app">사⁠이⁠트 보⁠기</a> · <a href="https://github.com/JEONJOOHYUN/maple-dashboard">코⁠드</a>
     </td>
   </tr>
   <tr>
-    <td><a href="https://nyamnyam-canvas.vercel.app/demo"><img src="./assets/nyamnyam.png" width="200" alt="냠냠캔버스 시연 화면"></a></td>
+    <td><a href="https://nyamnyam-canvas.vercel.app/demo"><img src="./assets/nyamnyam.png" width="140" alt="냠냠캔버스 시연 화면"></a></td>
     <td>
-      <img src="./assets/icon-nyamnyam.png" width="20" height="20" alt=""> <b>냠냠캔버스</b> · 졸업작품 · 2인 팀장<br>
-      먹은 만큼 그림이 자라는 아이 식습관 앱과 ESP32 무게 저울<br>
-      <sub>Next.js · Supabase Realtime · ESP32 · Arduino · Playwright</sub><br>
-      <a href="https://nyamnyam-canvas.vercel.app/demo">체험해 보기</a> · <a href="https://github.com/JEONJOOHYUN/nyamnyam-canvas">코드</a>
+      <img src="./assets/icon-nyamnyam.png" width="20" height="20" alt=""> <b>냠⁠냠⁠캔⁠버⁠스</b> · 졸⁠업⁠작⁠품 · 2⁠인 팀⁠장<br>
+      먹⁠은 만⁠큼 그⁠림⁠이 자⁠라⁠는 아⁠이 식⁠습⁠관 앱⁠과 ESP32 무⁠게 저⁠울<br>
+      <sub>Next.js · Supabase Realtime · ESP32 · Arduino · Playwright</sub><br>
+      <a href="https://nyamnyam-canvas.vercel.app/demo">체⁠험⁠해 보⁠기</a> · <a href="https://github.com/JEONJOOHYUN/nyamnyam-canvas">코⁠드</a>
     </td>
   </tr>
   <tr>
-    <td><a href="https://www.youtube.com/watch?v=NnAXeprRV0w"><img src="./assets/monoglyph.png" width="200" alt="MonoGlyph 화면"></a></td>
+    <td><a href="https://www.youtube.com/watch?v=NnAXeprRV0w"><img src="./assets/monoglyph.png" width="140" alt="MonoGlyph 화면"></a></td>
     <td>
-      <img src="./assets/icon-monoglyph.png" width="20" height="20" alt=""> <b>MonoGlyph</b> · 3인 팀 · 2025 한이음 드림업 장려상<br>
-      AI로 나만의 스타일 폰트를 만드는 웹 서비스<br>
-      <sub>React · TypeScript · MX-Font</sub><br>
-      <a href="https://www.youtube.com/watch?v=NnAXeprRV0w">시연 영상</a> · <a href="https://github.com/JEONJOOHYUN/MonoGlyph">코드</a>
+      <img src="./assets/icon-monoglyph.png" width="20" height="20" alt=""> <b>MonoGlyph</b> · 3⁠인 팀 · 2025 한⁠이⁠음 드⁠림⁠업 장⁠려⁠상<br>
+      AI⁠로 나⁠만⁠의 스⁠타⁠일 폰⁠트⁠를 만⁠드⁠는 웹 서⁠비⁠스<br>
+      <sub>React · TypeScript · Tailwind CSS</sub><br>
+      <a href="https://www.youtube.com/watch?v=NnAXeprRV0w">시⁠연 영⁠상</a> · <a href="https://github.com/JEONJOOHYUN/MonoGlyph">코⁠드</a>
     </td>
   </tr>
   <tr>
-    <td><a href="https://www.youtube.com/watch?v=EQWMjf3YXiU"><img src="./assets/typonic.png" width="200" alt="Typonic 화면"></a></td>
+    <td><a href="https://www.youtube.com/watch?v=EQWMjf3YXiU"><img src="./assets/typonic.png" width="140" alt="Typonic 화면"></a></td>
     <td>
-      <img src="./assets/icon-typonic.png" width="20" height="20" alt=""> <b>Typonic</b> · 4인 팀 · 학과 최우수 프로젝트<br>
-      AI 기반 코드/커스텀 타자 연습 플랫폼<br>
-      <sub>Next.js · React · TypeScript · Tailwind CSS</sub><br>
-      <a href="https://www.youtube.com/watch?v=EQWMjf3YXiU">시연 영상</a> · <a href="https://github.com/JEONJOOHYUN/Typonic-Front">코드</a>
+      <img src="./assets/icon-typonic.png" width="20" height="20" alt=""> <b>Typonic</b> · 4⁠인 팀 · 학⁠과 최⁠우⁠수 프⁠로⁠젝⁠트<br>
+      AI 기⁠반 코⁠드 · 커⁠스⁠텀 타⁠자 연⁠습 플⁠랫⁠폼<br>
+      <sub>Next.js · React · TypeScript · Tailwind CSS</sub><br>
+      <a href="https://www.youtube.com/watch?v=EQWMjf3YXiU">시⁠연 영⁠상</a> · <a href="https://github.com/JEONJOOHYUN/Typonic-Front">코⁠드</a>
     </td>
   </tr>
 </table>
 
-## 기술 스택
+## 기⁠술 스⁠택
 
 <p>
   <img src="https://img.shields.io/badge/React-18181b?logo=react&logoColor=61dafb" alt="React">
