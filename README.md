@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
-  <img alt="전주현 · Frontend Developer — 직접 쓰는 서비스를 만들고 운영하며, AI 도구와 함께 UI 디테일과 상태 관리를 다듬는 프론트엔드 개발자입니다." src="./assets/banner-light.png">
+  <img alt="전주현 · Full-Stack Developer — 직접 쓰는 서비스를 화면부터 DB · 배포 · 운영까지 만들고, Claude Code · Codex와 스펙 · 리뷰 · 검증을 거쳐 개발하는 풀스택 개발자입니다." src="./assets/banner-light.png">
 </picture>
 
 <p align="center">
@@ -57,14 +57,18 @@
   <img src="https://img.shields.io/badge/Next.js-18181b?logo=nextdotjs&logoColor=white" alt="Next.js">
   <img src="https://img.shields.io/badge/TypeScript-18181b?logo=typescript&logoColor=3178c6" alt="TypeScript">
   <img src="https://img.shields.io/badge/Tailwind%20CSS-18181b?logo=tailwindcss&logoColor=38bdf8" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/React%20Native-18181b?logo=react&logoColor=61dafb" alt="React Native">
+  <img src="https://img.shields.io/badge/shadcn%2Fui-18181b?logo=shadcnui&logoColor=white" alt="shadcn/ui">
+</p>
+<p>
   <img src="https://img.shields.io/badge/Supabase-18181b?logo=supabase&logoColor=3ecf8e" alt="Supabase">
   <img src="https://img.shields.io/badge/Vercel-18181b?logo=vercel&logoColor=white" alt="Vercel">
   <img src="https://img.shields.io/badge/GitHub%20Actions-18181b?logo=githubactions&logoColor=2088ff" alt="GitHub Actions">
+  <img src="https://img.shields.io/badge/Vitest-18181b?logo=vitest&logoColor=6e9f18" alt="Vitest">
+  <img src="https://img.shields.io/badge/Playwright-18181b" alt="Playwright">
 </p>
 <p>
   <img src="https://img.shields.io/badge/Claude%20Code-18181b?logo=claude&logoColor=d97757" alt="Claude Code">
   <img src="https://img.shields.io/badge/Codex-18181b?logo=openai&logoColor=white" alt="Codex">
   <img src="https://img.shields.io/badge/Orca-18181b" alt="Orca">
-  <img src="https://img.shields.io/badge/OpenAI%20API-18181b?logo=openai&logoColor=white" alt="OpenAI API">
+  <img src="https://img.shields.io/badge/Git-18181b?logo=git&logoColor=f05032" alt="Git">
 </p>
