@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://portfolio-eight-omega-91.vercel.app"><img src="https://img.shields.io/badge/%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4-OPEN-18181b?style=for-the-badge&labelColor=3f3f46" alt="포트폴리오"></a>
-  <a href="https://maple-dashboard-eta.vercel.app"><img src="https://img.shields.io/badge/%EB%A9%94%EC%9D%B4%ED%94%8C%20%EB%8C%80%EC%8B%9C%EB%B3%B4%EB%93%9C-LIVE-ea7a1f?style=for-the-badge&labelColor=3f3f46" alt="메이플 대시보드"></a>
+  <a href="https://mautils.com"><img src="https://img.shields.io/badge/%EB%A9%94%EC%9D%B4%ED%94%8C%20%EC%9C%A0%ED%8B%B8%EB%A6%AC%ED%8B%B0-LIVE-ea7a1f?style=for-the-badge&labelColor=3f3f46" alt="메이플 유틸리티"></a>
   <a href="https://nyamnyam-canvas.vercel.app/demo"><img src="https://img.shields.io/badge/%EB%83%A0%EB%83%A0%EC%BA%94%EB%B2%84%EC%8A%A4-DEMO-f59e0b?style=for-the-badge&labelColor=3f3f46" alt="냠냠캔버스 체험"></a>
 </p>
 
@@ -13,12 +13,12 @@
 
 <table>
   <tr>
-    <td width="156"><a href="https://maple-dashboard-eta.vercel.app"><img src="./assets/maple.png" width="140" alt="메이플 대시보드 홈 화면"></a></td>
+    <td width="156"><a href="https://mautils.com"><img src="./assets/maple.png" width="140" alt="메이플 유틸리티 홈 화면"></a></td>
     <td>
-      <img src="./assets/icon-maple.png" width="20" height="20" alt=""> <b>메⁠이⁠플 대⁠시⁠보⁠드</b> · 개⁠인 · 운⁠영 중<br>
+      <img src="./assets/icon-maple.png" width="20" height="20" alt=""> <b>메⁠이⁠플 유⁠틸⁠리⁠티</b> · 개⁠인 · 운⁠영 중<br>
       계⁠산⁠기⁠부⁠터 썬⁠데⁠이 예⁠측 · 숙⁠제 현⁠황⁠까⁠지, 매⁠일 쓰⁠며 키⁠운 메⁠이⁠플 도⁠구 사⁠이⁠트<br>
       <sub>Next.js · Supabase · NEXON Open API · CLOVA OCR · GitHub Actions</sub><br>
-      <a href="https://maple-dashboard-eta.vercel.app">사⁠이⁠트 보⁠기</a> · <a href="https://github.com/JEONJOOHYUN/maple-dashboard">코⁠드</a>
+      <a href="https://mautils.com">사⁠이⁠트 보⁠기</a> · <a href="https://github.com/JEONJOOHYUN/maple-dashboard">코⁠드</a>
     </td>
   </tr>
   <tr>
