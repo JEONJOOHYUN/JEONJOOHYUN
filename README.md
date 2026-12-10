@@ -18,7 +18,7 @@
       <img src="./assets/icon-maple.png" width="20" height="20" alt=""> <b>메⁠이⁠플 유⁠틸⁠리⁠티</b> · 개⁠인 · 운⁠영 중<br>
       계⁠산⁠기⁠부⁠터 썬⁠데⁠이 예⁠측 · 숙⁠제 현⁠황⁠까⁠지, 매⁠일 쓰⁠며 키⁠운 메⁠이⁠플 도⁠구 사⁠이⁠트<br>
       <sub>Next.js · Supabase · NEXON Open API · CLOVA OCR · GitHub Actions</sub><br>
-      <a href="https://mautils.com">사⁠이⁠트 보⁠기</a> · <a href="https://github.com/JEONJOOHYUN/maple-dashboard">코⁠드</a>
+      <a href="https://mautils.com">사⁠이⁠트 보⁠기</a> · <a href="https://github.com/JEONJOOHYUN/mautils">소⁠개 · 업⁠데⁠이⁠트</a>
     </td>
   </tr>
   <tr>
