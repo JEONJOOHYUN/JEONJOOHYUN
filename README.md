@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.png">
-  <img alt="전주현 · Full-Stack Developer — 직접 쓰는 서비스를 화면부터 DB · 배포 · 운영까지 만들고, Claude Code · Codex와 스펙 · 리뷰 · 검증을 거쳐 개발하는 풀스택 개발자입니다." src="./assets/banner-light.png">
+  <img alt="풀스택 개발자 전주현 — 1,000명이 찾은 서비스를 혼자 만들고 운영합니다." src="./assets/banner-light.png">
 </picture>
 
 <p align="center">
@@ -9,24 +9,26 @@
   <a href="https://nyamnyam-canvas.vercel.app/demo"><img src="https://img.shields.io/badge/%EB%83%A0%EB%83%A0%EC%BA%94%EB%B2%84%EC%8A%A4-DEMO-f59e0b?style=for-the-badge&labelColor=3f3f46" alt="냠냠캔버스 체험"></a>
 </p>
 
-## 대⁠표 프⁠로⁠젝⁠트
+## 메⁠이⁠플 유⁠틸⁠리⁠티
+
+<a href="https://mautils.com"><img src="./assets/maple.png" width="480" alt="메이플 유틸리티 홈 화면"></a>
+
+**혼⁠자 만⁠들⁠고 운⁠영 · 방⁠문⁠자 1,034⁠명 · 가⁠입 회⁠원 292⁠명**<br>
+메⁠이⁠플⁠스⁠토⁠리⁠의 숙⁠제⁠와 수⁠익, 강⁠화 기⁠댓⁠값⁠을 한⁠곳⁠에⁠서 보⁠는 사⁠이⁠트⁠입⁠니⁠다.<br>
+<sub>Next.js · Supabase · NEXON Open API · CLOVA OCR · GitHub Actions</sub><br>
+<a href="https://mautils.com">사⁠이⁠트 보⁠기</a> · <a href="https://github.com/JEONJOOHYUN/mautils">소⁠개 · 업⁠데⁠이⁠트</a>
+
+<sub>2026.12.11 공⁠개 뒤 2⁠주 기⁠준, 방⁠문⁠자⁠는 Microsoft Clarity(봇 제⁠외)</sub>
+
+## 다⁠른 프⁠로⁠젝⁠트
 
 <table>
   <tr>
-    <td width="156"><a href="https://mautils.com"><img src="./assets/maple.png" width="140" alt="메이플 유틸리티 홈 화면"></a></td>
-    <td>
-      <img src="./assets/icon-maple.png" width="20" height="20" alt=""> <b>메⁠이⁠플 유⁠틸⁠리⁠티</b> · 개⁠인 · 운⁠영 중<br>
-      계⁠산⁠기⁠부⁠터 썬⁠데⁠이 예⁠측 · 숙⁠제 현⁠황⁠까⁠지, 매⁠일 쓰⁠며 키⁠운 메⁠이⁠플 도⁠구 사⁠이⁠트<br>
-      <sub>Next.js · Supabase · NEXON Open API · CLOVA OCR · GitHub Actions</sub><br>
-      <a href="https://mautils.com">사⁠이⁠트 보⁠기</a> · <a href="https://github.com/JEONJOOHYUN/mautils">소⁠개 · 업⁠데⁠이⁠트</a>
-    </td>
-  </tr>
-  <tr>
-    <td><a href="https://nyamnyam-canvas.vercel.app/demo"><img src="./assets/nyamnyam.png" width="140" alt="냠냠캔버스 시연 화면"></a></td>
+    <td width="156"><a href="https://nyamnyam-canvas.vercel.app/demo"><img src="./assets/nyamnyam.png" width="140" alt="냠냠캔버스 시연 화면"></a></td>
     <td>
       <img src="./assets/icon-nyamnyam.png" width="20" height="20" alt=""> <b>냠⁠냠⁠캔⁠버⁠스</b> · 졸⁠업⁠작⁠품 · 2⁠인 팀⁠장<br>
       먹⁠은 만⁠큼 그⁠림⁠이 자⁠라⁠는 아⁠이 식⁠습⁠관 앱⁠과 ESP32 무⁠게 저⁠울<br>
-      <sub>Next.js · Supabase Realtime · ESP32 · Arduino · Playwright</sub><br>
+      <sub>Next.js · Supabase Realtime · ESP32 · Arduino</sub><br>
       <a href="https://nyamnyam-canvas.vercel.app/demo">체⁠험⁠해 보⁠기</a> · <a href="https://github.com/JEONJOOHYUN/nyamnyam-canvas">코⁠드</a>
     </td>
   </tr>
@@ -63,12 +65,9 @@
   <img src="https://img.shields.io/badge/Supabase-18181b?logo=supabase&logoColor=3ecf8e" alt="Supabase">
   <img src="https://img.shields.io/badge/Vercel-18181b?logo=vercel&logoColor=white" alt="Vercel">
   <img src="https://img.shields.io/badge/GitHub%20Actions-18181b?logo=githubactions&logoColor=2088ff" alt="GitHub Actions">
-  <img src="https://img.shields.io/badge/Vitest-18181b?logo=vitest&logoColor=6e9f18" alt="Vitest">
-  <img src="https://img.shields.io/badge/Playwright-18181b" alt="Playwright">
 </p>
 <p>
   <img src="https://img.shields.io/badge/Claude%20Code-18181b?logo=claude&logoColor=d97757" alt="Claude Code">
   <img src="https://img.shields.io/badge/Codex-18181b?logo=openai&logoColor=white" alt="Codex">
-  <img src="https://img.shields.io/badge/Orca-18181b" alt="Orca">
   <img src="https://img.shields.io/badge/Git-18181b?logo=git&logoColor=f05032" alt="Git">
 </p>
