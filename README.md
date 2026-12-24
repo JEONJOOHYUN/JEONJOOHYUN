@@ -36,9 +36,9 @@
     <td><a href="https://www.youtube.com/watch?v=NnAXeprRV0w"><img src="./assets/monoglyph.png" width="140" alt="MonoGlyph 화면"></a></td>
     <td>
       <img src="./assets/icon-monoglyph.png" width="20" height="20" alt=""> <b>MonoGlyph</b> · 3⁠인 팀 · 2025 한⁠이⁠음 드⁠림⁠업 장⁠려⁠상<br>
-      AI⁠로 나⁠만⁠의 스⁠타⁠일 폰⁠트⁠를 만⁠드⁠는 웹 서⁠비⁠스<br>
-      <sub>React · TypeScript · Tailwind CSS</sub><br>
-      <a href="https://www.youtube.com/watch?v=NnAXeprRV0w">시⁠연 영⁠상</a> · <a href="https://github.com/JEONJOOHYUN/MonoGlyph">코⁠드</a>
+      AI⁠로 나⁠만⁠의 폰⁠트⁠를 만⁠드⁠는 웹 서⁠비⁠스<br>
+      <sub>Next.js · TypeScript · Tailwind CSS</sub><br>
+      <a href="https://www.youtube.com/watch?v=NnAXeprRV0w">시⁠연 영⁠상</a> · <a href="https://github.com/JEONJOOHYUN/MonoGlyph">AI 코⁠드</a>
     </td>
   </tr>
   <tr>
