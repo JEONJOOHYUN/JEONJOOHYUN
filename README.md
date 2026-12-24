@@ -65,9 +65,5 @@
   <img src="https://img.shields.io/badge/Supabase-18181b?logo=supabase&logoColor=3ecf8e" alt="Supabase">
   <img src="https://img.shields.io/badge/Vercel-18181b?logo=vercel&logoColor=white" alt="Vercel">
   <img src="https://img.shields.io/badge/GitHub%20Actions-18181b?logo=githubactions&logoColor=2088ff" alt="GitHub Actions">
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Claude%20Code-18181b?logo=claude&logoColor=d97757" alt="Claude Code">
-  <img src="https://img.shields.io/badge/Codex-18181b?logo=openai&logoColor=white" alt="Codex">
   <img src="https://img.shields.io/badge/Git-18181b?logo=git&logoColor=f05032" alt="Git">
 </p>
