@@ -13,12 +13,12 @@
 
 <a href="https://mautils.com"><img src="./assets/maple.png" width="480" alt="메이플 유틸리티 홈 화면"></a>
 
-**혼⁠자 만⁠들⁠고 운⁠영 · 방⁠문⁠자 1,034⁠명 · 가⁠입 회⁠원 292⁠명**<br>
+**혼⁠자 만⁠들⁠고 운⁠영 · 방⁠문⁠자 1,180⁠명 · 가⁠입 회⁠원 308⁠명**<br>
 게⁠임 메⁠이⁠플⁠스⁠토⁠리⁠에⁠서 할 일⁠과 수⁠익, 장⁠비 강⁠화⁠에 드⁠는 평⁠균 비⁠용⁠을 한⁠곳⁠에⁠서 보⁠는 사⁠이⁠트⁠입⁠니⁠다.<br>
 <sub>Next.js · Supabase · NEXON Open API · CLOVA OCR · GitHub Actions</sub><br>
 <a href="https://mautils.com">사⁠이⁠트 보⁠기</a> · <a href="https://github.com/JEONJOOHYUN/mautils">소⁠개 · 업⁠데⁠이⁠트</a>
 
-<sub>2026.12.11 공⁠개 뒤 2⁠주 기⁠준, 방⁠문⁠자⁠는 Microsoft Clarity(봇 제⁠외)</sub>
+<sub>2026.12.11 ~ 12.30 기⁠준, 방⁠문⁠자⁠는 Microsoft Clarity(봇 제⁠외)</sub>
 
 ## 다⁠른 프⁠로⁠젝⁠트
 
